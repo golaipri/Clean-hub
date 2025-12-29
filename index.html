@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Hub - Expert Laundry & Dry Cleaning Services</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-tshirt me-2"></i>Clean Hub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold text-white mb-4">
+                        Expert Laundry & Dry Cleaning Services
+                    </h1>
+                    <p class="lead text-white mb-4">
+                        Clean Hub is transforming fabric care with reliable and premium laundry services. 
+                        Combining advanced technology with expert care, we ensure your clothes receive 
+                        the attention they deserve.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <button type="button" class="btn btn-warning btn-lg px-4" onclick="scrollToServices()">
+                            <i class="fas fa-list me-2"></i>Our Services
+                        </button>
+                        <button type="button" class="btn btn-outline-light btn-lg px-4" onclick="scrollToContact()">
+                            <i class="fas fa-phone me-2"></i>Book Now
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <i class="fas fa-tshirt hero-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Our Services</h2>
+                    <p class="lead text-muted">Professional care for all your cleaning needs</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card text-center h-100">
+                        <div class="service-icon">
+                            <i class="fas fa-tshirt"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Laundry</h4>
+                        <p class="text-muted">Professional washing, drying, and folding services for all your clothes.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card text-center h-100">
+                        <div class="service-icon">
+                            <i class="fas fa-spray-can"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Dry Cleaning</h4>
+                        <p class="text-muted">Expert dry cleaning for delicate fabrics and formal wear.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card text-center h-100">
+                        <div class="service-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Ironing</h4>
+                        <p class="text-muted">Professional ironing and pressing services for crisp, clean clothes.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card text-center h-100">
+                        <div class="service-icon">
+                            <i class="fas fa-shoe-prints"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Shoe Cleaning</h4>
+                        <p class="text-muted">Complete shoe cleaning and polishing services for all footwear types.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="text-center mb-5">
+                        <h2 class="display-5 fw-bold text-primary mb-3">Laundry Price List</h2>
+                        <p class="lead text-muted">Transparent pricing for all our services</p>
+                    </div>
+                    
+                    <div class="card shadow-lg">
+                        <div class="card-body p-0">
+                            <div class="table-responsive">
+                                <table class="table table-hover mb-0">
+                                    <thead class="table-primary">
+                                        <tr>
+                                            <th class="fw-bold py-3">Service</th>
+                                            <th class="fw-bold py-3 text-end">Price</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-iron text-primary me-2"></i>
+                                                <strong>Iron (Iron + Fold)</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹8/PC</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-spray-can text-primary me-2"></i>
+                                                <strong>Starch</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹50/PC</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-tshirt text-primary me-2"></i>
+                                                <strong>Clothes (Wash + Iron + Fold)</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹199/KG</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-bed text-primary me-2"></i>
+                                                <strong>Blanket Above 4KG (Wash + Fold)</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹100/KG</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-female text-primary me-2"></i>
+                                                <strong>Sarees (Wash + Iron + Fold)</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹170/PC</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-hand-holding-water text-primary me-2"></i>
+                                                <strong>Towels</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹30/PC</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-window-maximize text-primary me-2"></i>
+                                                <strong>Curtain</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹150/KG</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-couch text-primary me-2"></i>
+                                                <strong>Carpet</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹100/KG</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="py-3">
+                                                <i class="fas fa-user-tie text-primary me-2"></i>
+                                                <strong>Blazers / Shoes</strong>
+                                            </td>
+                                            <td class="py-3 text-end fw-bold text-primary">@ ₹250/PC</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container text-center">
+            <h3 class="display-6 fw-bold mb-3">
+                <i class="fas fa-gift me-2"></i>Special Offer
+            </h3>
+            <p class="lead mb-0">
+                <strong>Above 2 KG Pickup/Delivery Will Be FREE!</strong>
+            </p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold text-primary mb-4">About Clean Hub</h2>
+                    <p class="lead text-muted mb-4">
+                        Clean Hub was founded with a simple mission: to provide exceptional laundry and 
+                        dry cleaning services that make your life easier. We understand that your clothes 
+                        are more than just fabric – they're memories, investments, and expressions of your style.
+                    </p>
+                    <p class="text-muted">
+                        Since our establishment, we have been committed to delivering professional, reliable, 
+                        and eco-friendly cleaning solutions. Our team of experienced professionals uses 
+                        state-of-the-art equipment and premium cleaning products to ensure your garments 
+                        receive the care they deserve.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="text-center">
+                        <i class="fas fa-tshirt about-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <h2 class="display-5 fw-bold text-primary mb-4">Why Choose Clean Hub?</h2>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-check-circle text-success fs-3"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="fw-bold">Quality Service</h5>
+                                    <p class="text-muted">Professional care with attention to detail</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-truck text-success fs-3"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="fw-bold">Free Pickup</h5>
+                                    <p class="text-muted">Convenient pickup and delivery service</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-clock text-success fs-3"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="fw-bold">Fast Turnaround</h5>
+                                    <p class="text-muted">Quick and efficient service delivery</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-shield-alt text-success fs-3"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="fw-bold">Safe & Secure</h5>
+                                    <p class="text-muted">Your clothes are in safe hands</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="text-center">
+                        <i class="fas fa-bullseye about-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="display-5 fw-bold text-primary mb-3">Contact Us</h2>
+                    <p class="lead text-muted">Get in touch with us for all your laundry needs</p>
+                </div>
+            </div>
+            
+            <div class="row g-5">
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <h3 class="fw-bold text-primary mb-4">Get In Touch</h3>
+                    <p class="text-muted mb-4">
+                        Ready to experience our premium laundry services? Contact us today and let us 
+                        take care of all your cleaning needs with professional care and attention to detail.
+                    </p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="fw-bold mb-2">Our Locations</h6>
+                                    <div class="mb-3">
+                                        <p class="text-muted mb-1">
+                                            <strong>Location 1:</strong>
+                                        </p>
+                                        <p class="text-muted mb-0">
+                                            <a href="https://maps.google.com/maps?q=Shop+No.03,+Near+Aspire+Sport+Club,+In+front+of+Grand+Bay+Society,+Solapur+Road" 
+                                               target="_blank" 
+                                               class="text-decoration-none text-muted address-link">
+                                                Shop No.03, Near Aspire Sport Club,<br>
+                                                In front of Grand Bay Society,<br>
+                                                Solapur Road.
+                                                <i class="fas fa-external-link-alt ms-1"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                    <div>
+                                        <p class="text-muted mb-1">
+                                            <strong>Location 2:</strong>
+                                        </p>
+                                        <p class="text-muted mb-0">
+                                            <a href="https://maps.google.com/maps?q=At+ghule+park,+near+zilla+parishad+primary+school,+manjari+bk,+pune+412307" 
+                                               target="_blank" 
+                                               class="text-decoration-none text-muted address-link">
+                                                At ghule park, near zilla parishad primary school,<br>
+                                                manjari bk, pune 412307
+                                                <i class="fas fa-external-link-alt ms-1"></i>
+                                            </a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="fw-bold mb-2">Phone Numbers</h6>
+                                    <p class="text-muted mb-1">
+                                        <a href="tel:9168909989" class="text-decoration-none">91689 09989</a>
+                                    </p>
+                                    <p class="text-muted mb-1">
+                                        <a href="tel:9763654000" class="text-decoration-none">9763654000</a>
+                                    </p>
+                                    <p class="text-muted mb-0">
+                                        <a href="tel:9172661606" class="text-decoration-none">9172661606</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h6 class="fw-bold mb-2">Email</h6>
+                                    <p class="text-muted mb-0">
+                                        <a href="mailto:info@cleanhub.com" class="text-decoration-none">info@cleanhub.com</a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <h3 class="fw-bold text-primary mb-4">Send us a Message</h3>
+                            <form id="contactForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name *</label>
+                                        <input type="text" class="form-control" id="firstName" name="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name *</label>
+                                        <input type="text" class="form-control" id="lastName" name="lastName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="service" class="form-label">Service Required</label>
+                                        <select class="form-select" id="service" name="service">
+                                            <option value="">Select a service</option>
+                                            <option value="laundry">Laundry</option>
+                                            <option value="dry-cleaning">Dry Cleaning</option>
+                                            <option value="ironing">Ironing</option>
+                                            <option value="shoe-cleaning">Shoe Cleaning</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message *</label>
+                                        <textarea class="form-control" id="message" name="message" rows="5" placeholder="Tell us about your requirements..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg px-5" id="submitBtn">
+                                            <i class="fas fa-paper-plane me-2"></i>Send Message
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <!-- Success/Error Messages -->
+                            <div id="formMessages" class="mt-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="row mt-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="text-center">
+                        <h4 class="fw-bold text-primary mb-4">Quick Actions</h4>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <a href="tel:9168909989" class="btn btn-outline-primary btn-lg w-100">
+                                    <i class="fas fa-phone me-2"></i>Call Now
+                                </a>
+                            </div>
+                            <div class="col-md-4">
+                                <a href="https://wa.me/919172661606" class="btn btn-success btn-lg w-100" target="_blank">
+                                    <i class="fab fa-whatsapp me-2"></i>WhatsApp
+                                </a>
+                            </div>
+                            <div class="col-md-4">
+                                <a href="#pricing" class="btn btn-warning btn-lg w-100">
+                                    <i class="fas fa-list me-2"></i>View Pricing
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-tshirt me-2"></i>Clean Hub
+                    </h5>
+                    <p class="text-muted">
+                        Your expert laundry and dry cleaning service. Affordable, high-quality care 
+                        with convenience and efficiency. Trust us for all your laundry needs.
+                    </p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html" class="text-muted text-decoration-none">Laundry</a></li>
+                        <li><a href="services.html" class="text-muted text-decoration-none">Dry Cleaning</a></li>
+                        <li><a href="services.html" class="text-muted text-decoration-none">Ironing</a></li>
+                        <li><a href="services.html" class="text-muted text-decoration-none">Shoe Cleaning</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="fw-bold mb-3">Contact Us</h6>
+                    <div class="text-muted mb-2">
+                        <p class="mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <strong>Location 1:</strong>
+                            <a href="https://maps.google.com/maps?q=Shop+No.03,+Near+Aspire+Sport+Club,+In+front+of+Grand+Bay+Society,+Solapur+Road" 
+                               target="_blank" 
+                               class="text-white text-decoration-none d-block ms-4">
+                                Shop No.03, Near Aspire Sport Club, In front of Grand Bay Society, Solapur Road.
+                                <i class="fas fa-external-link-alt ms-1"></i>
+                            </a>
+                        </p>
+                        <p class="mb-0">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <strong>Location 2:</strong>
+                            <a href="https://maps.google.com/maps?q=At+ghule+park,+near+zilla+parishad+primary+school,+manjari+bk,+pune+412307" 
+                               target="_blank" 
+                               class="text-white text-decoration-none d-block ms-4">
+                                At ghule park, near zilla parishad primary school, manjari bk, pune 412307
+                                <i class="fas fa-external-link-alt ms-1"></i>
+                            </a>
+                        </p>
+                    </div>
+                    <p class="text-muted mb-2">
+                        <i class="fas fa-phone me-2"></i>
+                        <a href="tel:9168909989" class="text-white text-decoration-none">91689 09989</a> | 
+                        <a href="tel:9763654000" class="text-white text-decoration-none">9763654000</a> | 
+                        <a href="tel:9172661606" class="text-white text-decoration-none">9172661606</a>
+                    </p>
+                    <p class="text-muted">
+                        <i class="fas fa-envelope me-2"></i>
+                        <a href="mailto:info@cleanhub.com" class="text-white text-decoration-none">info@cleanhub.com</a>
+                    </p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-0">&copy; 2025 Clean Hub. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Simple scroll functions for hero buttons
+        function scrollToServices() {
+            console.log('scrollToServices called');
+            const servicesSection = document.getElementById('services');
+            if (servicesSection) {
+                servicesSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                console.log('Services section not found');
+            }
+        }
+        
+        function scrollToContact() {
+            console.log('scrollToContact called');
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                console.log('Contact section not found');
+            }
+        }
+        // Contact form handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const formMessages = document.getElementById('formMessages');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form data
+                    const formData = new FormData(contactForm);
+                    const data = Object.fromEntries(formData);
+                    
+                    // Directly open WhatsApp with message
+                    sendWhatsAppMessage(data);
+                });
+            }
+            
+            function showMessage(type, message) {
+                const alertClass = type === 'success' ? 'alert-success' : 'alert-danger';
+                formMessages.innerHTML = `
+                    <div class="alert ${alertClass} alert-dismissible fade show" role="alert">
+                        <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-triangle'} me-2"></i>
+                        ${message}
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                `;
+            }
+            
+            function sendWhatsAppMessage(data) {
+                const message = `New Contact Form Submission:
+
+Name: ${data.firstName} ${data.lastName}
+Email: ${data.email}
+Phone: ${data.phone}
+Service: ${data.service || 'Not specified'}
+Message: ${data.message}
+
+Please contact this customer for Clean Hub services.`;
+                
+                const whatsappUrl = `https://wa.me/919172661606?text=${encodeURIComponent(message)}`;
+                
+                // Directly open WhatsApp
+                window.open(whatsappUrl, '_blank');
+                
+                // Reset form after opening WhatsApp
+                contactForm.reset();
+            }
+        });
+        
+        // Simple smooth scrolling function
+        function smoothScrollTo(targetId) {
+            const targetSection = document.querySelector(targetId);
+            if (targetSection) {
+                const offsetTop = targetSection.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+                return true;
+            }
+            return false;
+        }
+        
+        // Smooth scrolling and active navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all navigation links
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            
+            // Add click event listeners for navbar links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all links
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    
+                    // Add active class to clicked link
+                    this.classList.add('active');
+                    
+                    // Get target section
+                    const targetId = this.getAttribute('href');
+                    if (targetId.startsWith('#')) {
+                        const targetSection = document.querySelector(targetId);
+                        if (targetSection) {
+                            // Calculate offset for fixed navbar
+                            const offsetTop = targetSection.offsetTop - 80;
+                            
+                            // Smooth scroll to target
+                            window.scrollTo({
+                                top: offsetTop,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Add smooth scrolling for all anchor links (including hero buttons)
+            const allAnchorLinks = document.querySelectorAll('a[href^="#"]');
+            allAnchorLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    console.log('Clicked link:', targetId); // Debug log
+                    
+                    if (targetId.startsWith('#')) {
+                        const targetSection = document.querySelector(targetId);
+                        console.log('Target section found:', targetSection); // Debug log
+                        
+                        if (targetSection) {
+                            // Calculate offset for fixed navbar
+                            const offsetTop = targetSection.offsetTop - 80;
+                            console.log('Scrolling to:', offsetTop); // Debug log
+                            
+                            // Smooth scroll to target
+                            window.scrollTo({
+                                top: offsetTop,
+                                behavior: 'smooth'
+                            });
+                        } else {
+                            console.log('Target section not found for:', targetId);
+                        }
+                    }
+                });
+            });
+            
+            // Test if buttons are working
+            setTimeout(function() {
+                const heroSection = document.querySelector('.hero-section');
+                const servicesBtn = heroSection ? heroSection.querySelector('a[href="#services"]') : null;
+                const contactBtn = heroSection ? heroSection.querySelector('a[href="#contact"]') : null;
+                
+                console.log('Hero Services button found:', servicesBtn);
+                console.log('Hero Contact button found:', contactBtn);
+                
+                // Test if the onclick is working
+                if (servicesBtn) {
+                    console.log('Services button onclick:', servicesBtn.onclick);
+                }
+                if (contactBtn) {
+                    console.log('Contact button onclick:', contactBtn.onclick);
+                }
+                
+                // Test if target sections exist
+                const servicesSection = document.getElementById('services');
+                const contactSection = document.getElementById('contact');
+                console.log('Services section found:', servicesSection);
+                console.log('Contact section found:', contactSection);
+            }, 100);
+            
+            // Update active navigation on scroll
+            window.addEventListener('scroll', function() {
+                let current = '';
+                const sections = document.querySelectorAll('section[id]');
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    const sectionHeight = section.offsetHeight;
+                    
+                    if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                // Update active navigation
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+ 
